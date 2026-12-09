@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Datenschutzerklärung – [ENTWICKLERNAME]</title>
+  <title>Datenschutzerklärung – Ddr4ig99</title>
   <style>
     :root {
       --bg: #ffffff;
@@ -53,6 +53,12 @@
       font-size: 1.85rem;
       line-height: 1.25;
       margin: 0 0 0.5rem 0;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
     }
 
     h2 {
@@ -121,17 +127,21 @@
     <section>
       <h2>1. Geltungsbereich</h2>
       <p>
-        Diese Datenschutzerklärung gilt für alle mobilen Offline-Apps, die unter dem Entwicklernamen
+        Diese Datenschutzerklärung gilt für alle mobilen Apps, die unter dem Entwicklernamen
         <strong>Ddr4ig99</strong> veröffentlicht werden und auf diese Seite verweisen.
         Hierzu gehören insbesondere:
       </p>
       <div class="box">
         <ul>
-          <li>Riftwatch</li>
-          <!-- Neue Offline-Apps einfach hier als weitere Zeile ergänzen: -->
-          <!-- <li>[Name deiner zweiten App]</li> -->
+          <li><strong>Riftwatch</strong> – funktioniert offline und ohne Benutzerkonto (siehe Abschnitt 3)</li>
+          <li><strong>TerraGrid</strong> – benötigt eine Internetverbindung und ein Benutzerkonto (siehe Abschnitt 4)</li>
+          <!-- Weitere Apps einfach hier als weitere Zeile ergänzen und in Abschnitt 3 oder 4 einordnen: -->
+          <!-- <li>[Name der nächsten App]</li> -->
         </ul>
       </div>
+      <p>
+        Für die Website von TerraGrid und das Kundenportal gilt eine eigene Datenschutzerklärung.
+      </p>
     </section>
 
     <section>
@@ -146,11 +156,12 @@
     </section>
 
     <section>
-      <h2>3. Grundsatz: Keine Datenerhebung durch die Apps</h2>
+      <h2>3. Offline-Apps (Riftwatch): keine Datenerhebung</h2>
       <p>
-        Die unter Abschnitt 1 genannten Apps funktionieren vollständig offline und ohne Benutzerkonto.
-        Bei der Nutzung dieser Apps werden durch mich <strong>keine personenbezogenen Daten</strong> erhoben,
-        gespeichert, ausgewertet oder an Server von mir oder Dritten übertragen.
+        Riftwatch und weitere Apps, die ausdrücklich als Offline-App gekennzeichnet sind, funktionieren vollständig
+        offline und ohne Benutzerkonto. Bei der Nutzung dieser Apps werden durch mich
+        <strong>keine personenbezogenen Daten</strong> erhoben, gespeichert, ausgewertet oder an Server von mir oder
+        Dritten übertragen.
       </p>
       <ul>
         <li>Es erfolgt keine Registrierung und kein Login.</li>
@@ -164,20 +175,150 @@
     </section>
 
     <section>
-      <h2>4. Geräteberechtigungen</h2>
+      <h2>4. TerraGrid: welche Daten verarbeitet werden</h2>
       <p>
-        Soweit einzelne Apps für ihre jeweilige Funktion lokale Geräteberechtigungen anfordern
-        (z. B. Zugriff auf den lokalen Speicher zum Importieren oder Exportieren eigener Dateien),
-        werden diese Berechtigungen ausschließlich lokal auf deinem Gerät genutzt. Es findet zu keinem
-        Zeitpunkt eine Übertragung an mich oder Dritte statt.
+        TerraGrid ist ein Entdeckerspiel mit Karte. Die App spricht dafür mit einem Server, den ich betreibe.
+        Dort werden folgende Daten verarbeitet. Keine Werbung, kein Tracking und keine Analyse-Dienste.
+      </p>
+
+      <h3>4.1 Konto und Anmeldung</h3>
+      <div class="box">
+        <ul>
+          <li><strong>Daten:</strong> E-Mail-Adresse, Anzeigename, Passwort (nur als Hash, nie im Klartext), Rolle</li>
+          <li><strong>Zweck:</strong> Registrierung, Anmeldung, Zuordnung deines Spielstands</li>
+          <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Nutzungsvertrag)</li>
+          <li><strong>Speicherdauer:</strong> bis du dein Konto löschst</li>
+        </ul>
+      </div>
+      <p>
+        Damit du angemeldet bleibst, speichert die App ein Anmelde-Token im sicheren Speicher deines Geräts
+        (Keychain bzw. Keystore). Für die Registrierung und das Zurücksetzen des Passworts erhältst du eine E-Mail;
+        dafür nutze ich einen E-Mail-Dienstleister (Abschnitt 4.7).
+      </p>
+
+      <h3>4.2 Spielstand</h3>
+      <div class="box">
+        <ul>
+          <li>
+            <strong>Daten:</strong> besuchte Gebiete, gelöste Stationen und Quiz-Fehlversuche mit Zeitpunkt,
+            gesammelte Fundstücke (mit der Kartenzelle von etwa 70 m Kantenlänge und dem Zeitpunkt),
+            Sammlung, Andenken, Medaillen, Teammitgliedschaften
+          </li>
+          <li><strong>Zweck:</strong> Fortschritt, „Wo ich war“, einmaliges Sammeln pro Zeitraum, Statistik</li>
+          <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO</li>
+          <li><strong>Speicherdauer:</strong> bis du dein Konto löschst</li>
+        </ul>
+      </div>
+      <p>
+        Die Betreiber eines Gebiets (z. B. ein Park oder Veranstalter) sehen für ihr Gebiet deinen Anzeigenamen mit
+        Punkten, besuchten Stationen und der Anzahl deiner Fundstücke. Deine Position sehen sie nicht.
+        Ich und mein Support sehen alle Konten und Spielstände, aber keine Positionen.
+      </p>
+
+      <h3>4.3 Standort</h3>
+      <p>
+        Die App fragt den Standort deines Geräts ab, wenn du die Berechtigung erteilst. Er wird benötigt, um zu prüfen,
+        ob du an einer Station bist, und um Inhalte der Umgebung zu liefern. Die genauen Koordinaten werden dafür an
+        den Server gesendet, dort <strong>nicht gespeichert</strong> und nach der Prüfung verworfen. Gespeichert wird
+        nur das Ergebnis, z. B. dass du eine Station gelöst oder in einer Kartenzelle (etwa 70 m) etwas gefunden hast.
+        Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO und deine Einwilligung in der Systemabfrage
+        (Art. 6 Abs. 1 lit. a DSGVO), die du jederzeit in den Systemeinstellungen widerrufen kannst.
+        Ohne Standort kannst du die Karte ansehen, aber nichts vor Ort lösen oder sammeln.
       </p>
       <p>
-        Erteilte Berechtigungen kannst du jederzeit in den Systemeinstellungen deines Geräts widerrufen.
+        Optional kannst du in deinem Profil einen Lieblingsort (frei gewählte Koordinate und Name) für ein Karten-Banner
+        festlegen. Er ist nur für dich sichtbar und lässt sich jederzeit entfernen.
+      </p>
+
+      <h3>4.4 Kamera und Bilder</h3>
+      <p>
+        Die Kamera wird benötigt, um QR-Codes von Orten und Veranstaltungen zu scannen und um Bilder von Orten
+        aufzunehmen. QR-Codes werden auf dem Gerät gelesen. Bilder werden nur übertragen, wenn du sie ausdrücklich
+        einreichst (Art. 6 Abs. 1 lit. b DSGVO). Die Berechtigung kannst du jederzeit in den Systemeinstellungen
+        widerrufen.
+      </p>
+
+      <h3>4.5 Fehlerdiagnose und tägliches Signal</h3>
+      <div class="box">
+        <ul>
+          <li>
+            <strong>Fehlermeldungen:</strong> Wenn in der App ein Fehler auftritt, sendet sie automatisch App-Version,
+            Build, Gerätemodell, Systemversion, eine zufällige Installations-ID, den bereinigten Fehlertext und die
+            letzten Zeilen des App-Protokolls vor dem Fehler. E-Mail-Adressen, Tokens und Koordinaten werden vor dem
+            Speichern entfernt. Gespeichert wird 90 Tage nach dem letzten Auftreten des Fehlers.
+          </li>
+          <li>
+            <strong>Tägliches Signal:</strong> Einmal pro Tag und App-Version sendet die App die zufällige
+            Installations-ID, die Plattform (iOS oder Android) und die App-Version. Daraus ermittle ich, wie viele
+            Installationen aktiv sind, welche Versionen im Umlauf sind und wie viele Installationen ohne Absturz laufen.
+            Die Installations-ID ist weder mit deinem Konto noch mit deinem Gerät verknüpft und wird 90 Tage gespeichert.
+          </li>
+          <li>
+            <strong>Mindestversion:</strong> Beim Start fragt die App ab, ob die installierte Version noch unterstützt
+            wird. Dabei werden nur Plattform und App-Name übertragen.
+          </li>
+          <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer stabilen App)</li>
+        </ul>
+      </div>
+      <p>
+        Du kannst die automatische Fehlerübermittlung und das tägliche Signal in den Einstellungen der App
+        abschalten (Widerspruch nach Art. 21 DSGVO). Die Abfrage der Mindestversion bleibt davon unberührt, weil sie
+        keine Daten über dich oder deine Installation enthält. Die Daten liegen in einem eigenen Dienst auf meinem
+        Server, es wird kein externer Analyse-Dienst genutzt.
+      </p>
+      <p>
+        Sendest du aus der App selbst einen <strong>Problembericht</strong>, enthält er zusätzlich deine Notiz,
+        Gerätedaten, ein bereinigtes App-Protokoll und, wenn du angemeldet bist, dein Konto. Er wird 30 Tage
+        gespeichert und nur zur Bearbeitung deiner Meldung verwendet (Art. 6 Abs. 1 lit. f DSGVO).
+      </p>
+
+      <h3>4.6 Technische Daten bei der Verbindung</h3>
+      <p>
+        Bei jeder Verbindung zum Server sieht dieser technisch bedingt deine IP-Adresse. Zum Schutz vor
+        Passwort-Raten wird sie zusammen mit den Anmeldeversuchen 15 Minuten im Arbeitsspeicher gehalten und
+        nicht dauerhaft gespeichert (Art. 6 Abs. 1 lit. f DSGVO).
+      </p>
+
+      <h3>4.7 Empfänger und Dienstleister</h3>
+      <ul>
+        <li>
+          <strong>OpenFreeMap</strong> (Kartenkacheln): Die App lädt die Karte direkt von dort. Dabei werden deine
+          IP-Adresse und der angezeigte Kartenausschnitt übertragen.
+        </li>
+        <li>
+          <strong>Hosting-Anbieter des Servers:</strong> [HOSTING-ANBIETER, STANDORT – erst eintragen, wenn der Server-Anbieter feststeht] – verarbeitet alle oben genannten
+          Daten in meinem Auftrag (Auftragsverarbeitung nach Art. 28 DSGVO).
+        </li>
+        <li>
+          <strong>E-Mail-Versand über Gmail (Google):</strong> Registrierungs- und Passwort-Mails an deine E-Mail-Adresse
+          sende ich über Gmail (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland; dabei kann eine
+          Verarbeitung durch die Google LLC in den USA stattfinden). Google verarbeitet dabei deine E-Mail-Adresse und
+          den Inhalt der Mail. Die Übermittlung in die USA stützt sich auf den Angemessenheitsbeschluss der EU-Kommission
+          zum EU-US Data Privacy Framework, soweit Google dort zertifiziert ist.
+        </li>
+        <li>
+          <strong>Apple und Google</strong> für die Verteilung der App (Abschnitt 5).
+        </li>
+      </ul>
+      <p>Eine Weitergabe zu Werbezwecken oder der Verkauf von Daten findet nicht statt.</p>
+
+      <h3>4.8 Löschung deines Kontos</h3>
+      <p>
+        Du kannst dein Konto jederzeit in der App löschen (oder über den Löschlink im Store-Eintrag bzw. per E-Mail an
+        mich). Dann werden alle Daten zu deinem Konto sofort entfernt, auch deine Problemberichte. In Sicherungen
+        verschwinden sie nach spätestens 14 Tagen. Die ohnehin nicht auf dich zurückführbaren Installations-Daten aus
+        Abschnitt 4.5 laufen nach 90 Tagen aus.
       </p>
     </section>
 
     <section>
-      <h2>5. Download über App Stores</h2>
+      <h2>5. Geräteberechtigungen und Download über App Stores</h2>
+      <p>
+        Die Apps fordern Geräteberechtigungen nur für die jeweilige Funktion an (bei TerraGrid Standort und Kamera,
+        siehe Abschnitte 4.3 und 4.4; bei Riftwatch z. B. Zugriff auf den lokalen Speicher zum Importieren oder
+        Exportieren eigener Dateien). Erteilte Berechtigungen kannst du jederzeit in den Systemeinstellungen deines
+        Geräts widerrufen.
+      </p>
       <p>
         Beim Herunterladen einer App über den Google Play Store (Google Ireland Limited) oder den Apple App Store
         (Apple Distribution International Ltd.) werden technisch bedingt Daten (z. B. Nutzername, E-Mail-Adresse,
@@ -225,7 +366,7 @@
     <section>
       <h2>8. Deine Rechte als betroffene Person</h2>
       <p>
-        Sofern ich personenbezogene Daten von dir verarbeite (z. B. im Rahmen einer E-Mail-Anfrage), stehen dir
+        Sofern ich personenbezogene Daten von dir verarbeite (z. B. bei TerraGrid oder im Rahmen einer E-Mail-Anfrage), stehen dir
         nach der DSGVO folgende Rechte zu:
       </p>
       <ul>
@@ -235,6 +376,7 @@
         <li>Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
         <li>Recht auf Datenübertragbarkeit (Art. 20 DSGVO)</li>
         <li>Recht auf Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)</li>
+        <li>Recht, eine erteilte Einwilligung jederzeit mit Wirkung für die Zukunft zu widerrufen (Art. 7 Abs. 3 DSGVO)</li>
       </ul>
       <p>
         Zudem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde über die Verarbeitung deiner
@@ -245,7 +387,7 @@
     <section>
       <h2>9. Änderungen dieser Datenschutzerklärung</h2>
       <p>
-        Ich behalte mir vor, diese Datenschutzerklärung anzupassen, sofern neue Apps hinzukommen oder sich
+        Ich behalte mir vor, diese Datenschutzerklärung anzupassen, sofern neue Apps oder Funktionen hinzukommen oder sich
         Funktionen bzw. rechtliche Anforderungen ändern. Die jeweils aktuelle Fassung ist stets unter dieser
         Adresse abrufbar.
       </p>
